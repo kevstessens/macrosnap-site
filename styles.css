@@ -1,4 +1,4 @@
-/* Macrosnap site theme — matches the iPhone app (dark, Urbanist + Doto, teal/violet/coral). */
+/* Macrosnap site theme — matches the iPhone app (dark, Urbanist + Doto, leaf/honey/rose, the Orchard palette). */
 
 @font-face {
   font-family: "Urbanist";
@@ -44,22 +44,22 @@
 }
 
 :root {
-  --ink: #121014;
-  --smoke: #2a262d;
-  --teal: #00d4a8;
-  --violet: #7a4dff;
-  --coral: #ff4f3a;
-  --carbs: #00d4a8;
-  --fat: #7a4dff;
-  --protein: #ff4f3a;
-  --over: #ff7a6a;
-  --text: #ffffff;
-  --muted: rgba(255, 255, 255, 0.68);
-  --faint: rgba(255, 255, 255, 0.42);
+  --ink: #13110f;
+  --smoke: #26221e;
+  --leaf: #a3d977;
+  --honey: #f2b544;
+  --rose: #ee8fb4;
+  --carbs: #f2b544;
+  --fat: #ee8fb4;
+  --protein: #a3d977;
+  --over: #ff6b4a;
+  --text: #fbf6ee;
+  --muted: rgba(251, 246, 238, 0.68);
+  --faint: rgba(251, 246, 238, 0.42);
   --card: rgba(255, 255, 255, 0.07);
   --hairline: rgba(255, 255, 255, 0.12);
   --wash: rgba(255, 255, 255, 0.08);
-  --glass: rgba(42, 38, 45, 0.78);
+  --glass: rgba(38, 34, 30, 0.78);
   --radius: 28px;
   --radius-sm: 18px;
   --max: 68rem;
@@ -97,9 +97,9 @@ body {
   z-index: 0;
   overflow: hidden;
   background:
-    radial-gradient(ellipse 58% 48% at 14% 18%, rgba(0, 212, 168, 0.42), transparent 68%),
-    radial-gradient(ellipse 50% 44% at 90% 22%, rgba(122, 77, 255, 0.40), transparent 70%),
-    radial-gradient(ellipse 36% 28% at 52% 4%, rgba(255, 79, 58, 0.22), transparent 70%),
+    radial-gradient(ellipse 58% 48% at 14% 18%, rgba(58, 132, 74, 0.55), transparent 68%),
+    radial-gradient(ellipse 50% 44% at 90% 22%, rgba(150, 66, 108, 0.42), transparent 70%),
+    radial-gradient(ellipse 36% 28% at 52% 4%, rgba(170, 112, 30, 0.22), transparent 70%),
     var(--ink);
 }
 
@@ -186,15 +186,15 @@ main {
 }
 
 a {
-  color: var(--teal);
+  color: var(--leaf);
 }
 
 a:hover {
-  color: var(--violet);
+  color: var(--rose);
 }
 
 :focus-visible {
-  outline: 2px solid var(--teal);
+  outline: 2px solid var(--leaf);
   outline-offset: 3px;
 }
 
@@ -205,7 +205,7 @@ a:hover {
   font-size: 0.78rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--teal);
+  color: var(--leaf);
 }
 
 h1,
@@ -282,7 +282,7 @@ h3 {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--teal) 0%, var(--violet) 52%, var(--coral) 100%);
+  background: linear-gradient(135deg, var(--leaf) 0%, var(--honey) 52%, var(--rose) 100%);
   color: var(--ink);
 }
 
@@ -346,6 +346,21 @@ h3 {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.9rem;
+}
+
+@media (min-width: 760px) {
+  .shots {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.hero-shot img {
+  max-width: 22rem;
+  margin-inline: auto;
+  border-radius: 2.8rem;
+  border: 8px solid #0a0a0a;
+  outline: 2px solid #3a3734;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55);
 }
 
 .shot {
@@ -417,7 +432,7 @@ h3 {
 }
 
 .site-footer a:hover {
-  color: var(--teal);
+  color: var(--leaf);
 }
 
 @media (min-width: 720px) {

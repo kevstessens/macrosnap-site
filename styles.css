@@ -1,4 +1,4 @@
-/* Macrosnap site theme — matches the iPhone app (dark, Urbanist + Doto). */
+/* Macrosnap site theme — matches the iPhone app (dark, Urbanist + Doto, aqua/sky/iris). */
 
 @font-face {
   font-family: "Urbanist";
@@ -46,9 +46,10 @@
 :root {
   --ink: #121014;
   --smoke: #2a262d;
-  --teal: #9be0d8;
-  --peach: #f6b08a;
-  --lilac: #be9bf2;
+  --aqua: #24d6c4;
+  --sky: #3a9dff;
+  --iris: #6e75ff;
+  --coral: #ff7a3d;
   --carbs: #f6b26b;
   --fat: #7fc8e8;
   --protein: #a9d97a;
@@ -60,7 +61,6 @@
   --hairline: rgba(255, 255, 255, 0.12);
   --wash: rgba(255, 255, 255, 0.08);
   --glass: rgba(42, 38, 45, 0.78);
-  --ink-contrast: #f7f4f8;
   --radius: 28px;
   --radius-sm: 18px;
   --max: 68rem;
@@ -98,10 +98,9 @@ body {
   z-index: 0;
   overflow: hidden;
   background:
-    radial-gradient(ellipse 55% 42% at 12% 8%, rgba(113, 122, 70, 0.55), transparent 68%),
-    radial-gradient(ellipse 48% 40% at 92% 4%, rgba(190, 155, 242, 0.42), transparent 70%),
-    radial-gradient(ellipse 36% 32% at 18% 42%, rgba(155, 224, 216, 0.22), transparent 70%),
-    radial-gradient(ellipse 40% 36% at 88% 78%, rgba(246, 176, 138, 0.22), transparent 70%),
+    radial-gradient(ellipse 58% 48% at 14% 18%, rgba(36, 214, 196, 0.42), transparent 68%),
+    radial-gradient(ellipse 50% 44% at 90% 22%, rgba(110, 117, 255, 0.40), transparent 70%),
+    radial-gradient(ellipse 36% 28% at 52% 4%, rgba(58, 157, 255, 0.22), transparent 70%),
     var(--ink);
 }
 
@@ -188,15 +187,15 @@ main {
 }
 
 a {
-  color: var(--teal);
+  color: var(--aqua);
 }
 
 a:hover {
-  color: var(--peach);
+  color: var(--sky);
 }
 
 :focus-visible {
-  outline: 2px solid var(--teal);
+  outline: 2px solid var(--aqua);
   outline-offset: 3px;
 }
 
@@ -207,7 +206,7 @@ a:hover {
   font-size: 0.78rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--teal);
+  color: var(--aqua);
 }
 
 h1,
@@ -284,7 +283,7 @@ h3 {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--teal) 0%, var(--peach) 52%, var(--lilac) 100%);
+  background: linear-gradient(135deg, var(--aqua) 0%, var(--sky) 52%, var(--iris) 100%);
   color: var(--ink);
 }
 
@@ -419,7 +418,7 @@ h3 {
 }
 
 .site-footer a:hover {
-  color: var(--teal);
+  color: var(--aqua);
 }
 
 @media (min-width: 720px) {

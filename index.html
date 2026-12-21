@@ -4,14 +4,163 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Macrosnap</title>
-    <style>
-      body { font-family: ui-sans-serif, system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1.25rem 4rem; line-height: 1.5; color: #121014; }
-      h1 { font-weight: 600; letter-spacing: -0.03em; }
-    </style>
+    <meta name="description" content="Macrosnap is a personal iPhone food log. Snap a plate, read a label, or type a meal. Photos and estimates stay on this iPhone." />
+    <link rel="icon" href="./assets/favicon.png" />
+    <link rel="apple-touch-icon" href="./assets/icon-180.png" />
+    <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <h1>Macrosnap</h1>
-    <p>Personal iPhone food log. Meals, photos, and estimates stay on your phone unless you turn on Google Drive backup.</p>
-    <p><a href="./privacy.html">Privacy Policy</a> · <a href="./support.html">Support</a></p>
+    <div class="atmosphere" aria-hidden="true"></div>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="./index.html">
+        <img src="./assets/icon.png" width="40" height="40" alt="" />
+        <span class="brand-name">Macrosnap</span>
+      </a>
+      <nav class="nav" aria-label="Site">
+        <a href="./index.html" aria-current="page">Home</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="hero-copy">
+          <img class="mark" src="./assets/icon.png" width="88" height="88" alt="Macrosnap app icon" />
+          <p class="kicker">Food log</p>
+          <h1>Macrosnap</h1>
+          <p class="lede">On-device food log for iPhone. Snap a plate, photograph a Nutrition Facts label, or type what you ate. You confirm every draft before it saves.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="./privacy.html">Privacy Policy</a>
+            <a class="btn btn-secondary" href="./support.html">Support</a>
+          </div>
+        </div>
+        <figure class="hero-shot">
+          <img src="./assets/screens/01-today.jpg" width="720" height="1565" alt="Macrosnap Today screen showing calories left and macros" />
+        </figure>
+      </section>
+
+      <section class="section">
+        <p class="kicker">What it is</p>
+        <h2>See what’s left, not just what you ate.</h2>
+        <p>Macrosnap is a personal food log made by Kev Stessens. Meals, photos, goals, weigh-ins, and food memory stay in an on-device database for your Google account. Plate estimates, label reading, and typed meals run on the phone. They are not sent to a cloud vision or language service.</p>
+      </section>
+
+      <section class="section">
+        <p class="kicker">Log</p>
+        <h2>Plate, label, or type it.</h2>
+        <div class="grid three">
+          <article class="card">
+            <h3>Plate</h3>
+            <p>Photo a meal. The estimate stays on this iPhone. Accuracy is weaker than a cloud vision model; that is accepted.</p>
+          </article>
+          <article class="card">
+            <h3>Label</h3>
+            <p>Read Nutrition Facts with on-device OCR. You are asked how much you ate, defaulting to one serving.</p>
+          </article>
+          <article class="card">
+            <h3>Type or ballpark</h3>
+            <p>Describe a meal, or ballpark a whole day. Food memory fills a draft from items you have logged before.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <p class="kicker">Today, trends, goals</p>
+        <h2>Calories and macros, on your terms.</h2>
+        <div class="grid two">
+          <article class="card">
+            <h3>Today</h3>
+            <p>See calories left against your goal, remaining macros, meals, and — if you grant Health access — energy, workouts, weight, and BMI.</p>
+          </article>
+          <article class="card">
+            <h3>Goals</h3>
+            <p>Set calories, protein, carbs, and fat independently: on or off, at least or at most. Energy can stay fixed or follow total burned.</p>
+          </article>
+          <article class="card">
+            <h3>Trends</h3>
+            <p>Review 7, 30, and 90 days of macros, intake versus total burned, net energy, and weight.</p>
+          </article>
+          <article class="card">
+            <h3>Home Screen widgets</h3>
+            <p>Snap meal shows calories left and opens the plate camera. Calories to burn adds Active and Resting Energy from Apple Health.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <p class="kicker">Screens</p>
+        <h2>From the app.</h2>
+        <div class="shots">
+          <figure class="shot">
+            <img src="./assets/screens/02-confirm.jpg" width="720" height="1565" alt="Confirm meal screen for a banana" />
+            <figcaption>Snap, check, then save.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="./assets/screens/03-log.jpg" width="720" height="1565" alt="Log screen with plate, label, type, and ballpark" />
+            <figcaption>On-device estimates. You always get the last word.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="./assets/screens/04-trends.jpg" width="720" height="1565" alt="Trends screen with 7-day macro charts" />
+            <figcaption>A week of macros, not a spreadsheet.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="./assets/screens/05-goals.jpg" width="720" height="1565" alt="Goal balance screen with independent macro goals" />
+            <figcaption>Each macro on its own terms.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="./assets/screens/06-widgets.jpg" width="720" height="1565" alt="Snap meal widgets on the iPhone Home Screen" />
+            <figcaption>Calories left, on the Home Screen.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="./assets/screens/01-today.jpg" width="720" height="1565" alt="Today dashboard with calories left" />
+            <figcaption>Calories and macros stay on this iPhone.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section">
+        <p class="kicker">On this iPhone</p>
+        <h2>What stays local.</h2>
+        <div class="grid two">
+          <article class="card">
+            <h3>Google Sign-In</h3>
+            <p>Sign in with Google so the diary on this phone belongs to you. Tokens stay in the iOS Keychain.</p>
+          </article>
+          <article class="card">
+            <h3>Drive backup, optional</h3>
+            <p>If you allow Drive, Macrosnap can write a JSON snapshot — and optional thumbnails — into a folder named Macrosnap. Access is limited to files this app creates.</p>
+          </article>
+          <article class="card">
+            <h3>Apple Health, optional</h3>
+            <p>Read-only: Active Energy, Resting Energy, workouts, weight, height, BMI, and optional body fat. Macrosnap does not write to Health.</p>
+          </article>
+          <article class="card">
+            <h3>No ads or analytics</h3>
+            <p>No ads. No analytics SDK. No sale of personal data. No sharing of your diary with other users. Macrosnap is a log, not medical advice.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <p class="kicker">Legal and help</p>
+        <h2>Privacy and support.</h2>
+        <p>Read how the app stores data, or write if you need help, a bug fix, or an account deletion.</p>
+        <div class="links-row">
+          <a class="btn btn-primary" href="./privacy.html">Privacy Policy</a>
+          <a class="btn btn-secondary" href="./support.html">Support</a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <nav aria-label="Footer">
+        <a href="./index.html">Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./support.html">Support</a>
+        <a href="mailto:kevstessens@gmail.com">kevstessens@gmail.com</a>
+      </nav>
+      <p>Macrosnap is a personal iPhone food log by Kev Stessens.</p>
+      <p>© 2026 Kev Stessens</p>
+    </footer>
   </body>
 </html>

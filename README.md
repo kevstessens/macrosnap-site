@@ -6,9 +6,9 @@ The pages share one theme (`styles.css`) that follows the app: dark ink backgrou
 
 ## Live URLs
 
-- Home: https://kevstessens.github.io/macrosnap-site/
-- Privacy Policy: https://kevstessens.github.io/macrosnap-site/privacy.html
-- Support: https://kevstessens.github.io/macrosnap-site/support.html
+- Home: https://kevinstessens.com/macrosnap-site/
+- Privacy Policy: https://kevinstessens.com/macrosnap-site/privacy.html
+- Support: https://kevinstessens.com/macrosnap-site/support.html
 
 Support contact: [kevstessens@gmail.com](mailto:kevstessens@gmail.com)
 

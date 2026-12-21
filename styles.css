@@ -1,4 +1,4 @@
-/* Macrosnap site theme — matches the iPhone app (dark, Urbanist + Doto, aqua/sky/iris). */
+/* Macrosnap site theme — matches the iPhone app (dark, Urbanist + Doto, teal/violet/coral). */
 
 @font-face {
   font-family: "Urbanist";
@@ -46,14 +46,13 @@
 :root {
   --ink: #121014;
   --smoke: #2a262d;
-  --aqua: #24d6c4;
-  --sky: #3a9dff;
-  --iris: #6e75ff;
-  --coral: #ff7a3d;
-  --carbs: #f6b26b;
-  --fat: #7fc8e8;
-  --protein: #a9d97a;
-  --over: #ff8d7a;
+  --teal: #00d4a8;
+  --violet: #7a4dff;
+  --coral: #ff4f3a;
+  --carbs: #00d4a8;
+  --fat: #7a4dff;
+  --protein: #ff4f3a;
+  --over: #ff7a6a;
   --text: #ffffff;
   --muted: rgba(255, 255, 255, 0.68);
   --faint: rgba(255, 255, 255, 0.42);
@@ -98,9 +97,9 @@ body {
   z-index: 0;
   overflow: hidden;
   background:
-    radial-gradient(ellipse 58% 48% at 14% 18%, rgba(36, 214, 196, 0.42), transparent 68%),
-    radial-gradient(ellipse 50% 44% at 90% 22%, rgba(110, 117, 255, 0.40), transparent 70%),
-    radial-gradient(ellipse 36% 28% at 52% 4%, rgba(58, 157, 255, 0.22), transparent 70%),
+    radial-gradient(ellipse 58% 48% at 14% 18%, rgba(0, 212, 168, 0.42), transparent 68%),
+    radial-gradient(ellipse 50% 44% at 90% 22%, rgba(122, 77, 255, 0.40), transparent 70%),
+    radial-gradient(ellipse 36% 28% at 52% 4%, rgba(255, 79, 58, 0.22), transparent 70%),
     var(--ink);
 }
 
@@ -187,15 +186,15 @@ main {
 }
 
 a {
-  color: var(--aqua);
+  color: var(--teal);
 }
 
 a:hover {
-  color: var(--sky);
+  color: var(--violet);
 }
 
 :focus-visible {
-  outline: 2px solid var(--aqua);
+  outline: 2px solid var(--teal);
   outline-offset: 3px;
 }
 
@@ -206,7 +205,7 @@ a:hover {
   font-size: 0.78rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--aqua);
+  color: var(--teal);
 }
 
 h1,
@@ -283,7 +282,7 @@ h3 {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--aqua) 0%, var(--sky) 52%, var(--iris) 100%);
+  background: linear-gradient(135deg, var(--teal) 0%, var(--violet) 52%, var(--coral) 100%);
   color: var(--ink);
 }
 
@@ -418,7 +417,7 @@ h3 {
 }
 
 .site-footer a:hover {
-  color: var(--aqua);
+  color: var(--teal);
 }
 
 @media (min-width: 720px) {

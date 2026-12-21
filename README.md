@@ -2,7 +2,7 @@
 
 Public GitHub Pages site for the Macrosnap iPhone food log. GitHub Pages deploys from `main` at the repository root.
 
-The pages share one theme (`styles.css`) that follows the app: dark ink background, Urbanist and Doto type, the aqua / sky / iris mark, and current store screenshots.
+The pages share one theme (`styles.css`) that follows the app: dark ink background, Urbanist and Doto type, the teal / violet / coral mark, and current store screenshots.
 
 ## Live URLs
 
